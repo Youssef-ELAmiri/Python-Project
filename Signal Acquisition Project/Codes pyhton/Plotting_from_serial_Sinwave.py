@@ -80,13 +80,13 @@ def update_Ts(val):
     else:
         Ts_slider.label.set_color('black')
 
-def update_Sh(val):
-    global MAX_POINTS
-    MAX_POINTS = int(val)
-    if val < 10:
-        Sh_slider.label.set_color('red')
-    else:
-        Sh_slider.label.set_color('black')
+# def update_Sh(val):
+#     global MAX_POINTS
+#     MAX_POINTS = int(val)
+#     if val < 10:
+#         Sh_slider.label.set_color('red')
+#     else:
+#         Sh_slider.label.set_color('black')
 
 def on_move(event):
     if event.inaxes == ax:
@@ -153,3 +153,4 @@ try:
 finally:
     port.close()
     print("Port fermé.")
+
