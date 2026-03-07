@@ -24,7 +24,6 @@ Ts = 10
 x = list(range(MAX_POINTS))
 y = deque([0]*MAX_POINTS, maxlen=MAX_POINTS)
 
-# CORRECTION 1 : L'axe X du spectre DOIT être calculé sur MAX_POINTS
 spectre_x = np.fft.rfftfreq(MAX_POINTS, 1/FS)
 spectre_y = np.zeros(len(spectre_x))
 freq = deque([0]*100, maxlen=100)
@@ -168,4 +167,5 @@ try:
 finally:
     if port.is_open:
         port.close()
+
     print("Port fermé.")
